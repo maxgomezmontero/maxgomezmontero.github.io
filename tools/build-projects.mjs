@@ -39,14 +39,14 @@ const ALL = [
     slug: 'projecttracker', cta: ['../Maxi_Gomez_Montero_Resume_AI_Engineer.pdf', 'Résumé · Applied AI (PDF)'], code: 'https://github.com/maxgomezmontero/projecttracker-core', track: 'Applied AI · project engineering', short: 'ProjectTracker',
     title: 'ProjectTracker',
     desc: 'The visual command center I run my projects from every day: project board, Today digest, a timeline per problem, 180-day schedule and flow maps, with rules-first email and ERP automation built in.',
-    lead: 'The visual command center I run my projects from every day. A board for every job, a digest of what changed, a timeline of each problem, a 180-day schedule and a flow map of what is holding each project — with the email, milestone and drawing automation built in. I built it on my own, for my own job as a project engineer: when the work needs a tool, I build it.',
-    meta: [['Role', 'Sole designer &amp; developer'], ['Built for', 'My own daily work as a project engineer'], ['When', 'Jun 2026 – present'], ['Stack', 'Electron · JavaScript · Outlook · Acumatica ERP · SharePoint'], ['Status', 'In daily use']],
+    lead: 'The desktop app I run my projects from every day: a board for every job, a digest of what changed, a timeline per issue, a 180-day schedule and a flow map of what each project is waiting on, with email, milestone and drawing automation built in. I built it on my own, for my own work as a project engineer.',
+    meta: [['Role', 'Sole designer &amp; developer'], ['Built for', 'My own daily work as a project engineer'], ['When', 'Jun 2026 – present'], ['Stack', 'Python · JavaScript (Electron) · Microsoft Graph API · Acumatica ERP · SharePoint'], ['Status', 'In daily use']],
     hero: `<div class="frame light"><video muted loop playsinline preload="none" data-loop data-src="${T}loop-story.mp4" poster="${T}loop-story-poster.webp" aria-label="ProjectTracker: the project board, then one project opened on its Story timeline" width="1280" height="800"></video></div>`,
     heroCap: 'Board → open a project → its Story: one lane per problem, colour = who has the ball. Recorded in the app running on fictional sample data; the real tool and its data are private.',
     tldr: [
       'Running ~20–25 live projects meant information spread across Outlook, the ERP and SharePoint: hours each week matching ~145 emails to jobs, updating the ERP by hand and catching drawing errors late.',
       'A desktop command center — board, Today digest, Story timelines, 180-day schedule, flow maps, equipment ledger — fed by rules-first automation that files email, detects milestones and checks drawings. I approve every ERP write; the LLM only writes one-line summaries.',
-      '~7.3 h saved per week (~340 h/year), 94% agreement with my past manual decisions, and real drawing errors caught before release.',
+      '~7.3 h saved per week (~340 h/year, estimated), 94% agreement with my past manual decisions, and real drawing errors caught before release.',
     ],
     sections: [
       ['tour', 'Tour', `<p>These are the screens I work in all day. Every screenshot and loop below is the real app running on <b>fictional sample data</b> — invented companies, people, job numbers and amounts. Click a screenshot to see it full size.</p>
@@ -107,7 +107,7 @@ const ALL = [
         ['Measure against my own history', 'Accuracy is reported as agreement with decisions I had already made by hand (94%), not as a self-reported model score.'],
         ['Index the past to answer the present', '1,697 equipment items from 620 archived projects are searchable by size and type, so “have we built this before?” takes seconds.'],
       ])],
-      ['results', 'Results', `${results([['~7.3 h', 'saved per week (~340 h/year)'], ['94%', 'agreement with my past manual decisions'], ['1,697', 'equipment items indexed from 620 projects'], ['44', 'drawing criteria checked automatically']])}
+      ['results', 'Results', `${results([['~7.3 h', 'saved per week (~340 h/year, estimated)'], ['94%', 'agreement with my past manual decisions'], ['1,697', 'equipment items indexed from 620 projects'], ['44', 'drawing criteria checked automatically']])}
         <p>Errors caught before a drawing was released include an order-number typo, a <b>350 vs 500 lb hook-load</b> mismatch and a ceiling-height mismatch.</p>`],
       ['evaluation', 'How I evaluated it', `<p>I didn’t trust the tool until it had been measured against real mail and real decisions. Three checks, each answering a different question:</p>
         ${results([['63% → 95%', 'email-to-project accuracy, first version vs. current'], ['1 / 141', 'approved proposals filed to the wrong project'], ['8,771', 'emails (one year) replayed to benchmark the detectors'], ['94%', 'agreement with my past manual decisions']])}
@@ -172,18 +172,56 @@ const ALL = [
   },
   /* ---------------------------------------------------------------- */
   {
+    slug: 'robotic-paint-line', track: 'Project engineering', short: 'Robotic paint line',
+    cta: ['../Maxi_Gomez_Montero_Resume_Manufacturing.pdf', 'Résumé · Manufacturing (PDF)'],
+    title: 'A four-booth robotic paint line, delivered on time',
+    desc: 'Project engineer and project manager on our side of a USD 1.8M robotic paint line for a window manufacturer: four booths, four FANUC robots, a clean room, built in two phases and delivered on time.',
+    lead: 'A robotic paint line for a window manufacturer: four booths with four FANUC robots (two primer, two topcoat), a conveyor and a clean room. I ran our side of it, about USD 1.8M of scope, from the week it was sold to the day it was finished.',
+    meta: [['Role', 'Project engineer &amp; project manager (our side)'], ['Customer', 'A window manufacturer'], ['When', 'Sold May 2025 · finished Aug 2026'], ['Our scope', 'Booths · conveyor · clean room · installers · advisory (~USD 1.8M)'], ['Status', 'Delivered on time · customer then ordered 3 more projects']],
+    hero: `<div class="frame light"><img src="../img/robotic-line/schematic.svg" alt="Illustrative schematic: a standalone conveyor loop through four robotic paint booths inside a clean room (phase 1), later connected in an L to the plant's main line (phase 2)" width="1200" height="560"></div>`,
+    heroCap: 'Illustrative schematic, not the customer’s layout: phase 1 was a standalone loop to prove the line; phase 2 connected it to the main line in an L.',
+    tldrHeads: ['Starting point', 'My role', 'Result'],
+    tldr: [
+      'I joined the project as soon as it was sold, in May 2025. The first layout had been drawn by our Director of Engineering.',
+      'Project engineer and project manager on our side: all later layout changes and drawings (AutoCAD), weekly integration meetings with the robot integrator and the customer, the open-issues list, and site visits every 2–4 weeks during installation.',
+      'Finished in August 2026, on time. The customer then bought three more projects from us.',
+    ],
+    sections: [
+      ['start', 'Starting point', '<p>The line was sold in May 2025 and I joined the project right away. The first layout had been drawn by our Director of Engineering. Our scope was the booths, the conveyor, the clean room, the installers and advisory, about USD 1.8M. The four FANUC robots (two primer, two topcoat) were programmed by a separate robot integrator.</p>'],
+      ['role', 'My role', `<div class="role-box"><p><b>Project engineer and project manager on our side.</b></p></div>
+        <ul>
+          <li><b>Drawings.</b> All the layout modifications, updates and additional drawings in AutoCAD after the first layout.</li>
+          <li><b>Integration.</b> I ran the weekly integration meetings with the robot integrator and the customer, covering the conveyor, booth and robot control panels.</li>
+          <li><b>Open issues.</b> I wrote down every open question and closed each one with the person who actually knew the answer.</li>
+          <li><b>On site.</b> I visited the plant every 2–4 weeks during installation.</li>
+        </ul>`],
+      ['phases', 'Two phases', steps([
+        '<b>Phase 1: a standalone loop.</b> The booths and robots ran on their own conveyor loop first, so the line could be proven before touching production.',
+        '<b>Phase 2: connection to the main line.</b> The loop was then connected to the plant’s main line in an L.',
+      ])],
+      ['issue', 'An issue on site', '<p>When the robots arrived, some tasks had no clear owner. To keep the installation moving, I went to the plant with three colleagues and we connected pneumatic and electrical lines that were outside our scope. We billed that work to the robot integrator afterwards.</p>'],
+      ['result', 'Result', results([['On time', 'sold May 2025, finished Aug 2026'], ['~USD 1.8M', 'our scope: booths, conveyor, clean room, installers, advisory'], ['4 + 4', 'robotic booths and FANUC robots (2 primer, 2 topcoat)'], ['3', 'more projects the customer bought from us afterwards']])],
+      ['lessons', 'What I do differently now', `<ul>
+          <li><b>Responsibility matrix.</b> Before installation, I build a matrix that assigns every interface between our scope, the robot integrator and the customer.</li>
+          <li><b>Critical interfaces in writing.</b> I close the critical 20% of those interfaces in writing before anyone goes to site.</li>
+        </ul>`],
+      ['confidential', 'Confidentiality', '<p class="conf">The customer is described generically and the schematic is illustrative, not their layout. No customer performance figures are stated.</p>'],
+    ],
+  },
+  /* ---------------------------------------------------------------- */
+  {
     slug: 'industrial-projects', track: 'Manufacturing', short: 'Industrial projects',
     title: 'Industrial equipment projects, concept to start-up',
-    desc: 'Engineering lead on paint and powder finishing lines for EV, heavy-equipment and building-products plants: 54 opportunities, USD 21M quoted.',
-    lead: 'Engineering lead on paint and powder finishing lines — booths, cure ovens, air make-up units, wash systems and conveyors — for EV, heavy-equipment and building-products plants.',
-    meta: [['Role', 'Project Engineer · engineering lead'], ['Team', 'Customers, sales, installers, OEM vendors'], ['When', 'Jan 2025 – present (intern Jan–May 2025, project engineer since Jun 2025)'], ['Tools', 'AutoCAD · FactoryCAD · Creo · Acumatica ERP'], ['Status', '54 opportunities · ~6 installs managed']],
+    desc: 'Engineering lead on paint and powder finishing lines for EV, heavy-equipment and building-products plants: 10 of 23 decided projects won (USD 4.85M), ~6 installations and start-ups.',
+    lead: 'Engineering lead on paint and powder finishing lines (booths, cure ovens, air make-up units, wash systems and conveyors) for EV, heavy-equipment and building-products plants.',
+    meta: [['Role', 'Project Engineer · engineering lead'], ['Team', 'Customers, sales, installers, OEM vendors'], ['When', 'Jan 2025 – present (intern Jan–May 2025, project engineer since Jun 2025)'], ['Tools', 'AutoCAD · FactoryCAD · Creo · Acumatica ERP'], ['Status', '10 of 23 won · ~6 installs and start-ups']],
     hero: `<div class="hero-duo"><img src="../img/drawings/paint-line-layout.webp" alt="Plan view of a paint line I laid out: conveyor loop, booth, load and unload zones, utility callouts" width="1800" height="666"><img src="../img/installs/large-equipment-booths.webp" alt="Two large-equipment paint booths on site, ready for start-up" width="1050" height="1400" loading="lazy"></div>`,
     heroCap: 'Left: an excerpt of one of my layout drawings. Right: two booths on site before start-up. Identifiers removed.',
     cta: ['../Maxi_Gomez_Montero_Resume_Manufacturing.pdf', 'Résumé · Manufacturing (PDF)'],
     tldr: [
       'Every plant needs a finishing system sized to its parts, throughput, building and utilities — and every quote and drawing has to close scope gaps before anything is fabricated.',
       'Process selection, airflow and thermal sizing, layouts and equipment specs; coordinating vendors such as GFS, Rohner, Nordson and Clemco; reviewing drawings and submittals; on-site installs and start-ups.',
-      '54 opportunities led (USD 21M quoted); 10 of 23 decided projects won (USD 4.85M); managed ~6 on-site installations and start-ups, including a multi-booth paint line for an EV manufacturer.',
+      '10 of 23 decided projects won (USD 4.85M); ~6 on-site installations and start-ups managed, including a multi-booth paint line for an EV manufacturer and a <a href="robotic-paint-line.html">USD 1.8M robotic paint line</a> delivered on time. 54 opportunities led, USD 21M quoted.',
     ],
     sections: [
       ['drawings', 'Drawings I produce', `<p>Ten excerpts from layout drawings I produced across five projects — paint lines, powder lines, blast systems, mix rooms and the utilities each plant has to provide. Pick a drawing; click it to open full size. Customer names, title blocks and equipment identifiers are removed.</p>${lab('engineering', 'Drawings')}`],
@@ -205,7 +243,7 @@ const ALL = [
       ['model3d', 'The line in 3D', `<p>A 3D model built from the dimensions on my layout drawings. Drag to orbit, pick a component, change the line speed.</p>${lab('engineering', '3D line')}`],
       ['simulator', 'Throughput &amp; cure, in numbers', `<p>A generic line to play with: line speed and part spacing set throughput; conveyor length in the oven sets dwell time, which has to meet the coating’s cure schedule.</p>${lab('engineering', 'Line simulator')}`],
       ['toolkit', 'The sizing math, open-sourced', '<p>I packaged the public physics and code-cited formulas behind a first-pass line sizing (booth airflow, make-up air and burner load, oven dwell and heat balance, conveyor speed and load, building clearances) as a Python library, a CLI and an MCP server, so an AI agent can size a line by calling tested functions instead of guessing numbers. Every result states its basis (code, physics or user input), and the package ships no design defaults: velocities, margins and geometry are always inputs.</p><p><a class="btn" href="https://github.com/maxgomezmontero/paint-line-toolkit" target="_blank" rel="noopener">paint-line-toolkit on GitHub <span class="arr">↗</span></a></p>'],
-      ['results', 'Results', results([['54', 'opportunities led'], ['USD 21M', 'quoted'], ['10 / 23', 'decided projects won (USD 4.85M)'], ['~6', 'installations &amp; start-ups managed on site']])],
+      ['results', 'Results', results([['10 / 23', 'decided projects won (USD 4.85M)'], ['~6', 'installations &amp; start-ups managed on site'], ['USD 1.8M', 'robotic paint line delivered on time'], ['54', 'opportunities led, USD 21M quoted']])],
       ['confidential', 'Confidentiality', '<p class="conf">Customers are described generically. Drawings are partial excerpts with identifiers removed; the 3D model and simulator are illustrative, not a customer’s line.</p>'],
     ],
   },
@@ -215,7 +253,7 @@ const ALL = [
     slug: 'lean-2k-assembly', track: 'Manufacturing · Lean', short: 'Lean redesign',
     title: 'Lean redesign proposal for a paint-mixing system assembly',
     desc: 'Time study, value stream map, muda costing and 5-Whys on a two-component mixing system assembly: a cell + kanban + SOP proposal worth an estimated $16.5K/year.',
-    lead: 'Time study, value stream map and 5-Whys on the assembly of a two-component paint mixing & dosing system. Only 15.5 of 666 lead-time hours added value — so we proposed fixing the flow.',
+    lead: 'Time study, value stream map and 5-Whys on the assembly of a two-component paint mixing & dosing system. Only 15.5 of 666 lead-time hours added value, so we proposed a redesign of the flow.',
     meta: [['Role', 'Team member · team of 5'], ['Where', 'Bradley University · with Dove Equipment'], ['When', 'Spring 2025 (final deck May 5, 2025)'], ['Methods', 'Time study · VSM · muda costing · 5 Whys · 5S · kanban · poka-yoke'], ['Status', 'Proposal (not implemented)']],
     hero: lab('lean', 'Flow simulation'),
     heroCap: 'The same eight assembly steps run as push (today) and as pull (the proposal). Rates are illustrative.',
@@ -243,7 +281,7 @@ const ALL = [
     slug: 'wire-edm-research', track: 'Research · ML', short: 'Wire-EDM research',
     title: 'Predicting surface roughness in wire EDM, while cutting',
     desc: 'Peer-reviewed research (Springer, 2026): a neural network that predicts wire-EDM surface roughness online from 12 machine-controller features.',
-    lead: 'Surface roughness is usually checked after the part is cut. We predicted it during the cut, from the machine controller’s own signals — published in Neural Computing and Applications (Springer, 2026).',
+    lead: 'Surface roughness is usually checked after the part is cut. We predicted it during the cut, from the machine controller’s own signals. Published in Neural Computing and Applications (Springer, 2026).',
     meta: [['Role', 'Co-author · M.S. research'], ['Authors', 'Chen, Gomez Montero &amp; Yu'], ['Published', '2026 · Neural Comput. &amp; Applic. 38, 87'], ['Methods', 'Full-factorial DOE · ANN (ReLU) · Python'], ['Result', '~95.8% average accuracy']],
     hero: lab('research', 'Neural network'),
     heroCap: 'A network shaped like the paper’s, trained live in your browser on synthetic data.',
@@ -265,7 +303,7 @@ const ALL = [
     slug: 'restaurant-system', track: 'Software', short: 'Restaurant system',
     title: 'Restaurant accounting &amp; analytics app',
     desc: 'A Windows desktop app that unifies POS PDFs, three delivery portals and paper receipts into payroll, reconciliation and menu margins. In daily use since Oct 2026.',
-    lead: 'A Windows desktop app that turns a restaurant’s scattered sales data — POS ticket PDFs, three delivery portals and paper receipts — into payroll, cash reconciliation, monthly close and menu margins.',
+    lead: 'A Windows desktop app that turns a restaurant’s scattered sales data (POS ticket PDFs, three delivery portals and paper receipts) into payroll, cash reconciliation, monthly close and menu margins.',
     meta: [['Role', 'Designer &amp; developer'], ['Built for', 'A restaurant’s owner and accountant'], ['When', 'Aug 2026 – present'], ['Stack', 'Electron · React · TypeScript · SQLite · OCR'], ['Status', 'In daily use since Oct 2026']],
     hero: lab('restaurant', 'Unify sales'),
     heroCap: 'Import five sample sources into one ledger. Invented menu and orders; the restaurant’s data is private.',
@@ -316,7 +354,7 @@ const ALL = [
     slug: 'beyond-work', track: 'Initiative · speaking', short: 'Beyond work',
     title: 'Beyond work: on stage and pitching ideas',
     desc: 'Graduate commencement speaker at Bradley University (2025) and three Latin American Innovation Rally pitches (2020, 2021, 2026), including a 1st place at provincial level.',
-    lead: 'Alongside engineering, I keep volunteering for the part of a project many engineers avoid: standing up and explaining it. Graduate commencement speaker at Bradley University, and three Latin American Innovation Rally pitches with my teams.',
+    lead: 'Graduate commencement speaker at Bradley University, and three Latin American Innovation Rally pitches with my teams.',
     meta: [['Role', 'Commencement speaker · rally team member'], ['Where', 'Bradley University (Peoria, IL) · Tucumán, Argentina'], ['When', '2020 – 2026'], ['Languages', 'English (speech) · Spanish (rallies)'], ['Status', 'Side activities, alongside my main job']],
     hero: yt('m2OsEzYm8Uo', 'Graduate commencement speech — Bradley University, Spring 2025', ' data-start="1376" data-end="1824"'),
     heroCap: 'Bradley University, Spring 2025 Master’s &amp; Doctoral Commencement · in English · plays the speech only (22:56 – 30:24, about 7 minutes).',
@@ -423,7 +461,7 @@ P.forEach((p, i) => {
 <meta property="og:image" content="${SITE}assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Maxi Gomez Montero — Manufacturing engineer who builds AI for the plant floor. Toronto/GTA, Canadian PR.">
+<meta property="og:image:alt" content="Maxi Gomez Montero — Manufacturing engineer who builds AI for the plant floor. Canadian PR, open to relocate to Toronto/GTA.">
 <meta property="og:site_name" content="Maxi Gomez Montero">
 <link rel="canonical" href="${SITE}projects/${p.slug}.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -466,7 +504,7 @@ ${p.sections.map(([id, t, body], j) => `    <section id="${id}"><h2><span class=
 </nav>
 </main>
 <footer class="case-foot wrap">
-  <p>Maxi Gomez Montero · Manufacturing engineer &amp; AI builder · Toronto/GTA · Canadian PR</p>
+  <p>Maxi Gomez Montero · Manufacturing engineer &amp; AI builder · Canadian PR · Open to relocate to Toronto/GTA · Available on 2 weeks’ notice</p>
   <div class="contact-links"><a href="mailto:maxigmontero@gmail.com">Email →</a><a href="https://www.linkedin.com/in/maxgomezmontero" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/maxgomezmontero" target="_blank" rel="noopener">GitHub ↗</a></div>
 </footer>
 ${/data-lab-inline/.test(p.hero + p.sections.map((s) => s[2]).join('')) ? `<script src="../assets/labs.js?v=${V}" defer></script>
@@ -517,7 +555,7 @@ NOTES.forEach((n, i) => {
 <meta property="og:image" content="${SITE}assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Maxi Gomez Montero — Manufacturing engineer who builds AI for the plant floor. Toronto/GTA, Canadian PR.">
+<meta property="og:image:alt" content="Maxi Gomez Montero — Manufacturing engineer who builds AI for the plant floor. Canadian PR, open to relocate to Toronto/GTA.">
 <link rel="canonical" href="${SITE}notes/${n.slug}.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f4f1">
@@ -549,7 +587,7 @@ ${nav}
 </nav>
 </main>
 <footer class="case-foot wrap">
-  <p>Maxi Gomez Montero · Manufacturing engineer &amp; AI builder · Toronto/GTA · Canadian PR</p>
+  <p>Maxi Gomez Montero · Manufacturing engineer &amp; AI builder · Canadian PR · Open to relocate to Toronto/GTA · Available on 2 weeks’ notice</p>
   <div class="contact-links"><a href="mailto:maxigmontero@gmail.com">Email →</a><a href="https://www.linkedin.com/in/maxgomezmontero" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/maxgomezmontero" target="_blank" rel="noopener">GitHub ↗</a></div>
 </footer>
 <script src="../assets/field.js?v=${V}" defer></script>

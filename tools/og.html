@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- Source of assets/og.png (1200x630 social share image). Edit here, then run:  node tools/render-pdfs.mjs -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Geist"; font-weight: 400 800; src: url("../assets/fonts/geist-latin.woff2") format("woff2"); }
+@font-face { font-family: "Geist Mono"; font-weight: 400 600; src: url("../assets/fonts/geist-mono-latin.woff2") format("woff2"); }
+@font-face { font-family: "Archivo Expanded"; font-weight: 800; src: url("../assets/fonts/archivo-expanded-800-latin.woff2") format("woff2"); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1200px; height: 630px; overflow: hidden; background: #f4f4f1; color: #0b0b0c; }
+svg { position: absolute; inset: 0; }
+.copy { position: absolute; left: 72px; top: 166px; }
+.name { font: 500 15px "Geist Mono", monospace; letter-spacing: .2em; text-transform: uppercase; color: #3b3b40; display: flex; align-items: center; gap: 14px; }
+.name i { width: 16px; height: 16px; border-radius: 3px; background: #e5132f; display: block; }
+h1 { margin-top: 26px; font: 800 64px/0.98 "Archivo Expanded", sans-serif; letter-spacing: -.005em; text-transform: uppercase; }
+h2 { margin-top: 26px; font: 700 41px "Geist", sans-serif; letter-spacing: -.02em; }
+h2 em { font-style: normal; color: #d0112b; }
+.foot { margin-top: 38px; font: 400 19px "Geist Mono", monospace; color: #3b3b40; }
+</style>
+</head>
+<body>
+<svg id="f" width="1200" height="630" aria-hidden="true"></svg>
+<div class="copy">
+  <p class="name"><i></i>Maxi Gomez Montero</p>
+  <h1>Manufacturing<br>engineer</h1>
+  <h2>who builds <em>AI</em> for the plant floor.</h2>
+  <p class="foot">Canadian PR · open to relocate to Toronto/GTA</p>
+</div>
+<script>
+// flow field of short dashes swirling around a drawn circle, red near it, grey far away
+const s = document.getElementById('f'), NS = 'http://www.w3.org/2000/svg', cx = 960, cy = 330, R = 118;
+const add = (tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); s.appendChild(e); return e; };
+for (let y = 12; y < 630; y += 26) for (let x = 560; x < 1200; x += 30) {
+  const dx = x - cx, dy = y - cy, d = Math.hypot(dx, dy);
+  if (d < R + 14) continue;
+  const t = Math.atan2(dy, dx) + Math.PI / 2 + 0.35 * Math.exp(-(d - R) / 140);
+  const L = 7, near = Math.max(0, 1 - (d - R) / 260), fade = Math.min(1, (x - 560) / 260);
+  const col = near > 0.15 ? `rgba(229,19,47,${(0.25 + 0.55 * near) * fade})` : `rgba(11,11,12,${0.16 * fade})`;
+  add('line', { x1: x - L * Math.cos(t), y1: y - L * Math.sin(t), x2: x + L * Math.cos(t), y2: y + L * Math.sin(t), stroke: col, 'stroke-width': 1.6, 'stroke-linecap': 'round' });
+}
+add('circle', { cx, cy, r: R, fill: 'none', stroke: '#3b3b40', 'stroke-width': 1.6 });
+add('path', { d: `M${cx - R - 20} ${cy}H${cx + R + 20}M${cx} ${cy - R - 20}V${cy + R + 20}`, stroke: '#3b3b40', 'stroke-width': 1.2, 'stroke-dasharray': '10 4 2 4' });
+</script>
+</body>
+</html>

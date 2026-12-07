@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!-- Source of Maxi_Gomez_Montero_Portfolio_OnePager.pdf. Edit here, then run:  node tools/render-pdfs.mjs
+     Facts must match the site and the résumés. Customer identifiers never appear. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Maxi Gomez Montero — One-page portfolio</title>
+<style>
+@font-face { font-family: "Geist"; font-weight: 400 800; src: url("../assets/fonts/geist-latin.woff2") format("woff2"); }
+@font-face { font-family: "Geist Mono"; font-weight: 400 600; src: url("../assets/fonts/geist-mono-latin.woff2") format("woff2"); }
+@font-face { font-family: "Archivo Expanded"; font-weight: 800; src: url("../assets/fonts/archivo-expanded-800-latin.woff2") format("woff2"); }
+@page { size: Letter; margin: 0; }
+:root { --ink: #0b0b0c; --t2: #3b3b40; --mut: #66666d; --red: #d0112b; --line: #dcdcd6; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 8.5in; height: 11in; }
+body { font-family: "Geist", "Segoe UI", sans-serif; color: var(--ink); font-size: 9pt; line-height: 1.33; padding: .42in .5in .38in; display: flex; flex-direction: column; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: inherit; text-decoration: none; }
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; padding-bottom: 12px; border-bottom: 2.5px solid var(--ink); }
+h1 { font-family: "Archivo Expanded", sans-serif; font-weight: 800; font-size: 21pt; line-height: 1; letter-spacing: -.01em; }
+.tag { margin-top: 7px; font-size: 11pt; white-space: nowrap; font-weight: 600; }
+.tag em { font-style: normal; color: var(--red); }
+.kick { margin-top: 5px; font-family: "Geist Mono", monospace; font-size: 7.6pt; letter-spacing: .08em; text-transform: uppercase; color: var(--mut); }
+.contact { text-align: right; font-size: 8.2pt; line-height: 1.45; white-space: nowrap; }
+.contact b { font-weight: 700; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
+.stats div { padding: 9px 12px 8px; border-left: 1px solid var(--line); }
+.stats div:first-child { border-left: 0; padding-left: 0; }
+.stats b { display: block; font-family: "Archivo Expanded", sans-serif; font-weight: 800; font-size: 15.5pt; color: var(--red); line-height: 1.05; }
+.stats b small { font-size: 9pt; }
+.stats span { display: block; margin-top: 4px; font-size: 8.2pt; line-height: 1.3; color: var(--t2); }
+.intro { padding: 8px 0 2px; font-size: 9.2pt; color: var(--t2); }
+.row { display: grid; grid-template-columns: 1.45in 1fr; gap: 16px; padding: 7px 0; border-top: 1px solid var(--line); }
+.row:first-of-type { border-top: 0; }
+.fig b { display: block; font-family: "Archivo Expanded", sans-serif; font-weight: 800; font-size: 13.5pt; line-height: 1.05; }
+.fig b.r { color: var(--red); }
+.fig span { display: block; margin: 2px 0 7px; font-size: 7.8pt; line-height: 1.25; color: var(--mut); }
+.k { font-family: "Geist Mono", monospace; font-size: 7.3pt; letter-spacing: .09em; text-transform: uppercase; color: var(--red); }
+h2 { margin: 2px 0 3px; font-size: 11pt; font-weight: 700; letter-spacing: -.01em; }
+.row p { color: var(--t2); }
+.out { margin-top: 4px; font-family: "Geist Mono", monospace; font-size: 7.7pt; color: var(--ink); }
+footer { margin-top: auto; padding-top: 9px; border-top: 2.5px solid var(--ink); display: flex; justify-content: space-between; font-size: 8.4pt; }
+footer .m { font-family: "Geist Mono", monospace; font-size: 7.4pt; color: var(--mut); letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Maxi Gomez Montero</h1>
+    <p class="tag">Manufacturing engineer who builds <em>AI</em> for the plant floor</p>
+    <p class="kick">Implementation · Integrations · Applied AI</p>
+  </div>
+  <div class="contact">
+    maxigmontero@gmail.com · +1 647-496-3238<br>
+    maxgomezmontero.github.io · github.com/maxgomezmontero<br>
+    linkedin.com/in/maxgomezmontero<br>
+    <b>Canadian PR · Open to relocate to Toronto/GTA</b><br>
+    <b>Available on 2 weeks' notice</b>
+  </div>
+</header>
+
+<section class="stats" aria-label="Key numbers">
+  <div><b>10 / 23</b><span>decided projects won as engineering lead (USD 4.85M)</span></div>
+  <div><b>~6</b><span>on-site installations and start-ups managed</span></div>
+  <div><b><small>USD </small>1.8M</b><span>robotic paint line delivered on time</span></div>
+  <div><b>~340 h/yr</b><span>saved by ProjectTracker, the app I built (estimated)</span></div>
+</section>
+
+<p class="intro">I deliver industrial equipment projects from concept to start-up, and I build the software I run them on: Python and JavaScript tools integrated with Outlook, SharePoint and the ERP, with a human approving every update. English · Spanish · French.</p>
+
+<main>
+  <div class="row">
+    <div class="fig"><b class="r">On time</b><span>sold May 2025, finished Aug 2026</span><b>+3</b><span>projects the customer bought afterwards</span></div>
+    <div>
+      <span class="k">Featured · project engineering · 2025 – 2026</span>
+      <h2>A four-booth robotic paint line for a window manufacturer</h2>
+      <p>Project engineer and project manager on our side (~USD 1.8M: booths, conveyor, clean room, installers, advisory); four FANUC robots programmed by a separate integrator. I owned every layout change after the first layout, ran the weekly integration meetings on the control panels and visited the plant every 2–4 weeks. When the robots arrived and some tasks had no clear owner, three colleagues and I went to site and did them ourselves. Now I build a responsibility matrix and close the critical 20% of interfaces in writing before install.</p>
+      <p class="out">Phase 1 standalone loop → phase 2 connected to the main line · delivered on time</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="fig"><b class="r">~6</b><span>installations &amp; start-ups managed</span></div>
+    <div>
+      <span class="k">Project engineering · Dove Equipment / ICAFe · 2025 – present</span>
+      <h2>Industrial finishing systems, concept to start-up</h2>
+      <p>Process selection, airflow and thermal sizing, layouts and specs for booths, ovens, AMUs and conveyors for EV, heavy-equipment and building-products plants; vendor coordination, drawing reviews, installs and start-ups, including a multi-booth paint line for an EV manufacturer.</p>
+      <p class="out">54 opportunities led · USD 21M quoted · 10 of 23 won · ~6 installations managed</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="fig"><b class="r">94%</b><span>agreement with past manual decisions</span><b>~145</b><span>emails a week filed by rules</span></div>
+    <div>
+      <span class="k">Applied AI · 2026 – present · used daily</span>
+      <h2>ProjectTracker — command center for a project engineer</h2>
+      <p>Python and JavaScript (Electron) desktop app on Outlook and SharePoint (Microsoft Graph API) and the Acumatica ERP API. Weighted-evidence email matching, milestone detectors and a 44-criteria drawing check decide; an LLM only writes one-line summaries; a human approves every ERP update.</p>
+      <p class="out">Accuracy 63% → 95% · ~7.3 h/week saved (estimated) · versioned in Git · open core on GitHub</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="fig"><b class="r">~95.8%</b><span>average accuracy</span><b>81</b><span>cuts, full-factorial DOE</span></div>
+    <div>
+      <span class="k">ML research · Springer · 2026</span>
+      <h2>Predicting wire-EDM surface roughness while cutting</h2>
+      <p>Neural network on 12 online controller features, trained on an 81-cut full-factorial experiment. Co-author, <i>Neural Computing and Applications</i> 38, 87.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="fig"><b class="r">9 mo</b><span>payback (team estimate)</span></div>
+    <div>
+      <span class="k">Lean · Bradley University · team of 5 · 2025</span>
+      <h2>Lean redesign proposal for a paint-mixing system assembly</h2>
+      <p>Time study, value stream map, five wastes costed and 5 Whys; proposed an assembly cell with 5S, kanban + poka-yoke and a standard procedure. Estimated $16.5K/year savings for a $12.4K investment (proposal, not implemented).</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="fig"><b class="r">Daily use</b><span>restaurant app since Oct 2026</span><b>+15%</b><span>warehouse efficiency</span></div>
+    <div>
+      <span class="k">Also</span>
+      <h2>Restaurant app · operations &amp; logistics · speaking</h2>
+      <p>Accounting and analytics desktop app (TypeScript, React, Electron, SQLite) used daily by a restaurant. Warehouse time studies and staffing models in Argentina. M.S. Manufacturing Engineering (GPA 4.0) and Graduate Commencement Speaker, Bradley University.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span><b>Case studies and demos:</b> maxgomezmontero.github.io</span>
+  <span class="m">Customer identifiers removed throughout</span>
+</footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">Illustrative schematic of a two-phase robotic paint line</title>
+  <desc id="d">Phase 1: a standalone conveyor loop through four robotic paint booths, used to prove the line. Phase 2: the loop connected to the plant's main line in an L. Not the customer's layout.</desc>
+  <style>
+    .bg{fill:#f4f4f1}
+    .loop{fill:none;stroke:#111;stroke-width:5;stroke-linejoin:round}
+    .main{fill:none;stroke:#9a9a94;stroke-width:5}
+    .link{fill:none;stroke:#e5132f;stroke-width:5;stroke-dasharray:14 10}
+    .booth{fill:#fff;stroke:#111;stroke-width:2.5}
+    .clean{fill:#fff;stroke:#111;stroke-width:2;stroke-dasharray:6 5}
+    .rob{fill:#e5132f}
+    .t{font:600 20px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#111}
+    .s{font:500 15px ui-monospace,Consolas,monospace;fill:#555;letter-spacing:.06em}
+    .r{font:700 15px ui-monospace,Consolas,monospace;fill:#e5132f;letter-spacing:.06em}
+    .g{font:500 15px ui-monospace,Consolas,monospace;fill:#8a8a84;letter-spacing:.06em}
+  </style>
+  <rect class="bg" width="1200" height="560"/>
+  <!-- clean room around the booth row -->
+  <rect class="clean" x="150" y="70" width="700" height="190" rx="6"/>
+  <text class="s" x="162" y="62">CLEAN ROOM</text>
+  <!-- phase 1 loop -->
+  <rect class="loop" x="110" y="170" width="780" height="240" rx="40"/>
+  <!-- four booths on the top run -->
+  <g>
+    <rect class="booth" x="180" y="120" width="140" height="100" rx="4"/>
+    <rect class="booth" x="340" y="120" width="140" height="100" rx="4"/>
+    <rect class="booth" x="520" y="120" width="140" height="100" rx="4"/>
+    <rect class="booth" x="680" y="120" width="140" height="100" rx="4"/>
+    <text class="t" x="250" y="178" text-anchor="middle">Booth 1</text>
+    <text class="t" x="410" y="178" text-anchor="middle">Booth 2</text>
+    <text class="t" x="590" y="178" text-anchor="middle">Booth 3</text>
+    <text class="t" x="750" y="178" text-anchor="middle">Booth 4</text>
+  </g>
+  <text class="t" x="500" y="300" text-anchor="middle">4 robotic booths · 4 FANUC robots</text>
+  <text class="s" x="500" y="328" text-anchor="middle">2 PRIMER · 2 TOPCOAT · ROBOTS PROGRAMMED BY THE ROBOT INTEGRATOR</text>
+  <text class="s" x="140" y="450">PHASE 1 · STANDALONE LOOP TO PROVE THE LINE</text>
+  <!-- phase 2: L connection to existing main line -->
+  <path class="link" d="M890 290 H1010 V500"/>
+  <path class="main" d="M330 500 H1150"/>
+  <text class="g" x="340" y="530">PLANT MAIN LINE</text>
+  <text class="r" x="1022" y="330">PHASE 2</text>
+  <text class="r" x="1022" y="352">L-SHAPED</text>
+  <text class="r" x="1022" y="374">CONNECTION</text>
+  <!-- legend -->
+  <text class="g" x="880" y="63">ILLUSTRATIVE · NOT TO SCALE</text>
+</svg>

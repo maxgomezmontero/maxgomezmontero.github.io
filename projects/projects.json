@@ -12,10 +12,16 @@
     "desc": "Two studies on human-approval gates for AI agents: does the agent keep the gate (an Inspect eval), and does the reviewer catch what is wrong (quality-inspection methods applied to LLM reviewers)?"
   },
   {
+    "slug": "robotic-paint-line",
+    "title": "A four-booth robotic paint line, delivered on time",
+    "track": "Project engineering",
+    "desc": "Project engineer and project manager on our side of a USD 1.8M robotic paint line for a window manufacturer: four booths, four FANUC robots, a clean room, built in two phases and delivered on time."
+  },
+  {
     "slug": "industrial-projects",
     "title": "Industrial equipment projects, concept to start-up",
     "track": "Manufacturing",
-    "desc": "Engineering lead on paint and powder finishing lines for EV, heavy-equipment and building-products plants: 54 opportunities, USD 21M quoted."
+    "desc": "Engineering lead on paint and powder finishing lines for EV, heavy-equipment and building-products plants: 10 of 23 decided projects won (USD 4.85M), ~6 installations and start-ups."
   },
   {
     "slug": "lean-2k-assembly",
